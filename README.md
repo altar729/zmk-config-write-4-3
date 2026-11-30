@@ -3,6 +3,8 @@
 A compact bluetooth enabled keyboard based on Write 40 v3.1 pcb
 With staggered layout alphas and Planck40 inspired bottom row
 
+Upd: now accomodates 4 usb devices, now have context menu button
+
 ## Keymap
 
 Current key binding, Ascii illustration also available in `.keybind` file
