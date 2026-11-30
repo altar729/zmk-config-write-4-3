@@ -3,7 +3,7 @@
 A compact bluetooth enabled keyboard based on Write 40 v3.1 pcb
 With staggered layout alphas and Planck40 inspired bottom row
 
-Upd: now accomodates 4 usb devices, now have context menu button
+Upd: now accomodates 4 usb devices, now have context menu button, now compiled on v0.3.0
 
 ## Keymap
 
